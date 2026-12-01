@@ -1,0 +1,1657 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Modestry On · 히잡 브랜드를 위한 AI 퍼스널컬러 트라이온</title>
+    <meta name="description" content="Modestry On · 히잡 브랜드를 위한 퍼스널컬러 진단과 AI 히잡 트라이온 솔루션 (B2B)" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Modestry On" />
+    <meta property="og:title" content="Modestry On · FIND YOUR BEST HIJAB" />
+    <meta property="og:description" content="히잡 착용자를 위한 AI 트라이온과 퍼스널컬러 진단" />
+    <meta property="og:image" content="assets/img/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <script src="assets/js/lang-init.js"></script>
+    <script src="assets/js/i18n-en.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+    <script src="assets/js/router.js" defer></script>
+    <script src="assets/js/inquiry-form.js" defer></script>
+    <script src="assets/js/configurator.js" defer></script>
+    <script src="assets/js/outfit-preview.js" defer></script>
+    <script src="assets/js/motion.js" defer></script>
+    <script src="assets/js/service.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header-in">
+        <a class="brand" href="#hijab-try-on" aria-label="Modestry On 홈"
+          ><img src="assets/img/logo-mo.png" alt="Modestry On" width="1260" height="232"
+        /></a>
+        <nav class="tabs" aria-label="주요 메뉴">
+          <a href="#hijab-try-on" data-view="hijab-try-on">HIJAB TRY ON</a>
+          <a href="#outfit-try-on" data-view="outfit-try-on">OUTFIT TRY ON</a>
+          <a data-i18n="nav.1" href="#contact" data-view="contact">도입문의</a>
+        </nav>
+        <div class="lang-sw" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+          <button type="button" data-lang="ko" aria-pressed="true" lang="ko">KO</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="view" data-view-panel="hijab-try-on">
+        <section class="intro" id="top">
+          <div class="wrap intro-in">
+            <p class="intro-eye">FIND YOUR BEST HIJAB · B2B</p>
+            <h1 data-i18n="hero.1" class="intro-h1">
+              당신의 비즈니스에서<br />무슬림 여성들에게<br />퍼스널컬러와 새로운 경험을 제공하세요
+            </h1>
+            <p data-i18n="hero.2" class="intro-sub">
+              히잡을 위해 만든 AI·AR 기술,<br class="m" />
+              실제 브랜드 데이터로 검증했습니다
+            </p>
+            <div class="ctas intro-ctas">
+              <a data-i18n="hero.3" class="btn btn-grad" href="#contact">도입 문의하기</a>
+              <a data-i18n="hero.4" class="btn btn-line" href="#live-try-on">라이브 트라이온 체험하기</a>
+            </div>
+          </div>
+          <div class="wrap">
+            <figure class="intro-fig">
+              <img
+                src="assets/img/hero-tryon-v3.webp"
+                width="1681"
+                height="936"
+                fetchpriority="high"
+                alt="히잡을 쓴 여성이 휴대폰으로 패턴 스카프를 실시간 가상 착용해 보는 모습"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="band band-paper" id="live-try-on">
+          <div class="wrap">
+            <div class="sec-head">
+              <p class="label">SOLUTION 01 : AI TRY ON</p>
+              <h2 data-i18n="tryon.1">
+                형태, 컬러, 드레이프<br class="m" />
+                모두 다르게<br />나만의 퍼스널 히잡을<br class="m" />
+                착용해 보세요!
+              </h2>
+            </div>
+            <div class="cfg" id="cfg">
+              <div class="cfg-stage">
+                <p class="cfg-title">Hijab <em>Try-On</em></p>
+                <div class="cfg-canvas">
+                  <img class="cfg-img on" id="cfg-img-a" src="assets/img/looks/bw-02-1.webp" width="640" height="800" alt="모델이 선택한 히잡을 착용한 트라이온 미리보기" />
+                  <img class="cfg-img" id="cfg-img-b" src="assets/img/looks/bw-02-1.webp" width="640" height="800" alt="" aria-hidden="true" />
+                  <span class="cfg-cap" id="cfg-cap" aria-live="polite">Ploum · Blue Gray Dot · Tied front</span>
+                </div>
+                <div class="photo-bar">
+                  <a class="btn btn-dark photo-main" href="https://modestryon.github.io/tryon-service/" target="_blank" rel="noopener"
+                    ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 8h3l2-3h6l2 3h3v11H4z"></path>
+                      <circle cx="12" cy="13" r="3.6"></circle></svg
+                    ><span data-i18n="upload.cta">내 사진으로 TRY ON</span></a
+                  >
+                  <div class="photo-tools">
+                    <a class="btn btn-ghost sm" href="https://modestryon.github.io/tryon-service/?loop" target="_blank" rel="noopener" data-i18n="upload.demo">샘플 모델 데모</a>
+                    <a class="btn btn-ghost sm" href="#service" data-i18n="upload.flow">서비스 흐름 보기</a>
+                  </div>
+                </div>
+                <p data-i18n="upload.note" class="cfg-note-s">
+                  내 사진은 트라이온 서비스에서 가입 없이 바로 분석·착용됩니다. 사진은 서버로 보내지 않습니다.
+                </p>
+              </div>
+              <div class="cfg-panel">
+                <fieldset class="cfg-group">
+                  <legend id="legend-form" data-i18n="tryon.2"><span>01</span>형태<small>숄 · 바왈</small></legend>
+                  <div class="cfg-opts cfg-forms" id="opt-form" role="radiogroup" aria-labelledby="legend-form"></div>
+                </fieldset>
+                <fieldset class="cfg-group">
+                  <legend id="legend-sku" data-i18n="tryon.3"><span>02</span>컬러<small>형태별 5종 · Ploum 컬렉션</small></legend>
+                  <div class="cfg-opts" id="opt-sku" role="radiogroup" aria-labelledby="legend-sku"></div>
+                </fieldset>
+                <fieldset class="cfg-group">
+                  <legend id="legend-drape" data-i18n="tryon.4"><span>03</span>드레이프<small>두르는 방법 5가지</small></legend>
+                  <div class="cfg-opts cfg-styles" id="opt-drape" role="radiogroup" aria-labelledby="legend-drape"></div>
+                </fieldset>
+                <fieldset class="cfg-group">
+                  <legend data-i18n="tryon.5"><span>04</span>원단 · 물성<small>새틴 · 비치지 않음</small></legend>
+                  <p class="cfg-props" id="cfg-props"></p>
+                  <p class="cfg-size" id="cfg-size"></p>
+                </fieldset>
+                <div class="cfg-act">
+                  <button data-i18n="tryon.6" type="button" class="btn btn-dark" id="cfg-random">랜덤 추천</button>
+                  <button data-i18n="tryon.7" type="button" class="btn btn-ghost" id="cfg-reset">원본으로</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-sand svc" id="service">
+          <div class="wrap">
+            <div class="svc-top">
+              <div class="sec-head">
+                <p class="label">B2C SERVICE : MODESTRY ON TRY-ON</p>
+                <h2 data-i18n="service.1">가입 없이 사진 한 장으로,<br />진단부터 착용까지</h2>
+                <p data-i18n="service.2" class="lead">
+                  실제 운영 중인 Modestry On 트라이온 서비스입니다.<br class="m" />
+                  고객이 직접 사진을 찍으면 피부톤·퍼스널컬러·얼굴형을 읽고,<br class="m" />
+                  상품별·드레이프별로 바로 써 본 뒤 포토 스트립으로 공유합니다.<br />
+                  브랜드 상품을 올리면 같은 흐름으로 B2C 유저에게 바로 노출됩니다.
+                </p>
+                <div class="ctas">
+                  <a data-i18n="service.3" class="btn btn-dark" href="https://modestryon.github.io/tryon-service/" target="_blank" rel="noopener">트라이온 서비스 열기 ↗</a>
+                  <button data-i18n="service.4" type="button" class="btn btn-ghost" id="svc-live">여기서 직접 체험하기</button>
+                </div>
+              </div>
+              <figure class="svc-device" id="svc-device">
+                <div class="svc-screen">
+                  <video id="svc-video" src="assets/media/service-loop.mp4" poster="assets/media/service-loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="트라이온 서비스 전체 흐름을 샘플 모델로 자동 재생한 화면"></video>
+                </div>
+                <figcaption data-i18n="service.5" class="svc-cap">iPad 키오스크 화면 · 샘플 모델 자동 재생</figcaption>
+              </figure>
+            </div>
+            <ol class="svc-steps">
+              <li>
+                <div class="svc-vis"><img src="assets/img/vt-skin.webp" width="640" height="801" loading="lazy" alt="얼굴 랜드마크로 이마·볼의 피부색을 측정하고 언더톤을 읽는 화면" /></div>
+                <span class="pc-n">01 — PHOTO &amp; ANALYSIS</span>
+                <h3 data-i18n="service.6">사진 한 장으로 얼굴 분석</h3>
+                <p data-i18n="service.7">가입 없이 촬영 · 얼굴과 어깨 위치를 자동으로 잡습니다.</p>
+              </li>
+              <li>
+                <div class="svc-vis"><img src="assets/img/vt-color.webp" width="640" height="801" loading="lazy" alt="얼굴만 남기고 퍼스널컬러 시즌 팔레트를 대어 보는 화면" /></div>
+                <span class="pc-n">02 — COLOR &amp; SHAPE</span>
+                <h3 data-i18n="service.8">퍼스널컬러와 얼굴형</h3>
+                <p data-i18n="service.9">같은 사진에서 시즌 컬러와 얼굴형을 함께 판정합니다.</p>
+              </li>
+              <li>
+                <div class="svc-vis"><img src="assets/img/looks/bw-02-3.webp" width="640" height="800" loading="lazy" alt="블루 그레이 도트 바왈을 체스트 커버로 착용한 모습" /></div>
+                <span class="pc-n">03 — TRY ON</span>
+                <h3 data-i18n="service.10">상품별 · 드레이프별 착용</h3>
+                <p data-i18n="service.11">얼굴과 어깨에 맞춰 모든 상품과 두르는 방법을 써 봅니다.</p>
+              </li>
+              <li>
+                <div class="svc-vis"><img src="assets/img/vt-strip.webp" width="640" height="801" loading="lazy" alt="착용 결과가 담긴 포토 스트립이 출력되는 화면" /></div>
+                <span class="pc-n">04 — STRIP</span>
+                <h3 data-i18n="service.12">포토 스트립으로 공유</h3>
+                <p data-i18n="service.13">저장하고, 공유하고, 브랜드와 서비스를 태그합니다.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="band band-sand" id="solution">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="diagnosis.1" class="label">SOLUTION 02 : 무슬림 특화 얼굴 진단</p>
+              <h2 data-i18n="diagnosis.2">얼굴형, 피부톤, 퍼스널컬러까지<br />히잡 착용자만을 위한 진단</h2>
+              <p data-i18n="diagnosis.3" class="lead">
+                히잡 착용자 3만 명을 학습한 독자 AI로<br class="m" />
+                히잡 색 반사까지 걸러낸<br class="m" />
+                진짜 피부톤을 측정하고,<br />진단 결과에 맞는 히잡을 바로 추천합니다.
+              </p>
+            </div>
+            <ol class="pc sol-steps">
+              <li class="pc-step">
+                <div class="pc-vis dg dg-reflect" role="img" aria-label="버건디 히잡이 얼굴에 비친 색을 감지한 뒤 위에서 아래로 반사광을 지워 실제 피부톤만 남기는 화면">
+                  <img class="dg-img" src="assets/img/diag-clean.webp" width="640" height="995" loading="lazy" alt="" />
+                  <img class="dg-img dg-tint" src="assets/img/diag-tint.webp" width="640" height="995" loading="lazy" alt="" />
+                  <span class="dg-frame" aria-hidden="true"></span>
+                  <span class="dg-line" aria-hidden="true"></span>
+                  <span class="dg-chip" aria-hidden="true"
+                    ><i class="k1">Detecting hijab color reflection</i><i class="k2">Removing reflection</i><i class="k3">✓ Reflection removed</i></span
+                  >
+                </div>
+                <span class="pc-n">01</span>
+                <h3 data-i18n="diagnosis.4">히잡 반사광 제거</h3>
+                <p data-i18n="diagnosis.5">
+                  히잡 색이 얼굴에 비친 영향을 감지해 지우고,<br class="m" />
+                  실제 피부톤만 남깁니다.
+                </p>
+              </li>
+              <li class="pc-step">
+                <div class="pc-vis dg">
+                  <video class="pc-anim" src="assets/media/diag-measure.mp4" poster="assets/media/diag-measure.jpg" autoplay muted loop playsinline preload="metadata" aria-label="얼굴 랜드마크로 피부색을 측정하고 퍼스널컬러와 얼굴형 비율을 재는 실제 서비스 화면"></video>
+                </div>
+                <span class="pc-n">02</span>
+                <h3 data-i18n="diagnosis.6">골격 &amp; 퍼스널컬러 측정</h3>
+                <p data-i18n="diagnosis.7">
+                  랜드마크로 얼굴형과 비율을 재고,<br class="m" />
+                  피부색으로 웜·쿨, 명도, 채도를 판정합니다.
+                </p>
+              </li>
+              <li class="pc-step">
+                <div class="pc-vis dg dg-rec" role="img" aria-label="봄 웜, 여름 쿨, 가을 웜, 겨울 쿨 히잡을 같은 얼굴에 비교해 여름 쿨을 고르고, 블루 그레이 도트·더스티 블루 스트라이프·더스티 모브 도트를 추천하는 화면">
+                  <div class="rec-head" aria-hidden="true">
+                    <small>PERSONAL COLOR RESULT</small>
+                    <b>Summer Cool · Soft</b>
+                    <span class="rec-pal"><i style="background:#c9cfd8"></i><i style="background:#9aa9bd"></i><i style="background:#b7a3b5"></i><i style="background:#8c9b9e"></i><i style="background:#c8b3b8"></i><i style="background:#6f7f99"></i></span>
+                  </div>
+                  <div class="rec-grid" aria-hidden="true">
+                    <span class="rtile t1"><img src="assets/img/looks/bw-03-1.webp" alt="" loading="lazy" /><em>Spring Warm</em><b>58</b></span>
+                    <span class="rtile t2 best"><img src="assets/img/looks/bw-02-1.webp" alt="" loading="lazy" /><em>Summer Cool</em><b>87</b><u>BEST</u></span>
+                    <span class="rtile t3"><img src="assets/img/looks/bw-01-1.webp" alt="" loading="lazy" /><em>Autumn Warm</em><b>41</b></span>
+                    <span class="rtile t4"><img src="assets/img/looks/sw-04-1.webp" alt="" loading="lazy" /><em>Winter Cool</em><b>63</b></span>
+                  </div>
+                  <div class="rec-list" aria-hidden="true">
+                    <small>Recommended for Summer Cool</small>
+                    <span class="rp"><img src="assets/img/sw-bw-02.webp" alt="" loading="lazy" /><em>Bawal · Blue Gray</em><b>Try on</b></span>
+                    <span class="rp"><img src="assets/img/sw-sw-05.webp" alt="" loading="lazy" /><em>Shawl · Dusty Blue</em><b>Try on</b></span>
+                    <span class="rp"><img src="assets/img/sw-bw-05.webp" alt="" loading="lazy" /><em>Bawal · Dusty Mauve</em><b>Try on</b></span>
+                  </div>
+                </div>
+                <span class="pc-n">03</span>
+                <h3 data-i18n="diagnosis.8">퍼스널컬러 기반 제품 추천</h3>
+                <p data-i18n="diagnosis.9">
+                  시즌별 컬러를 같은 얼굴에 비교해<br class="m" />
+                  가장 잘 맞는 시즌을 고르고,<br class="m" />
+                  해당 히잡을 바로 추천합니다.
+                </p>
+              </li>
+            </ol>
+            <div class="result-line">
+              <span class="rl-n num">9% → 27%</span>
+              <span data-i18n="diagnosis.10" class="rl-t">히잡 트라이온을 적용한 구간의 구매 전환율</span>
+              <a data-i18n="diagnosis.11" href="#results">성과 자세히 보기 →</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-ink problem" id="problem">
+          <div class="wrap">
+            <div class="sec-head">
+              <p class="pb-tag">
+                <span class="pb-badge">PROBLEM</span
+                ><span data-i18n="problem.1" class="label">지금의 온라인 히잡 쇼핑</span>
+              </p>
+              <h2 data-i18n="problem.2">
+                히잡은 얼굴 전체를 감싸는 상품인데,<br />온라인에서는<br class="m" />
+                써볼 수 없습니다
+              </h2>
+              <p data-i18n="problem.3" class="lead">
+                고객이 상세페이지에서 보는 건<br class="m" />
+                다른 사람이 쓴 사진 한 장뿐입니다.<br class="m" />
+                그래서 고르다 떠나고, 확신 없이 바꿔 보고,<br class="m" />
+                받아 본 뒤 실망합니다.
+              </p>
+            </div>
+            <div class="pb-grid">
+              <figure class="pb-vis">
+                <div class="pdp" aria-hidden="true">
+                  <div class="pdp-img">
+                    <img src="assets/img/pdp-ploum.webp" width="700" height="700" alt="" loading="lazy" />
+                  </div>
+                  <div class="pdp-b">
+                    <span data-i18n="problem.4" class="pdp-name">Ploum 새틴 바왈 · 블루 그레이 도트</span>
+                    <span class="pdp-sw"
+                      ><i class="on" style="background: #8c9b9e"></i><i style="background: #999b83"></i
+                      ><i style="background: #a8977d"></i><i style="background: #858881"></i
+                      ><i style="background: #a58c8c"></i
+                    ></span>
+                    <span data-i18n="problem.5" class="pdp-btn">장바구니 담기</span>
+                  </div>
+                </div>
+                <span data-i18n="problem.6" class="pb-q q1">쓰면 어떤 모양일까?</span>
+                <span data-i18n="problem.7" class="pb-q q2">화면 색이랑 실물이 같을까?</span>
+                <span data-i18n="problem.8" class="pb-q q3">내 피부톤엔 어떤 색이 맞지?</span>
+              </figure>
+              <ol class="pb-list">
+                <li>
+                  <span class="pb-k">01</span>
+                  <div>
+                    <h3 data-i18n="problem.9">고르다 떠납니다</h3>
+                    <p data-i18n="problem.10">색상 선택 단계에서 이탈하는 고객</p>
+                  </div>
+                  <strong class="pb-n num">68%</strong>
+                </li>
+                <li>
+                  <span class="pb-k">02</span>
+                  <div>
+                    <h3 data-i18n="problem.11">확신 없이 바꿔 봅니다</h3>
+                    <p data-i18n="problem.12">구매 전까지 색상 옵션을 바꿔 보는 횟수</p>
+                  </div>
+                  <strong data-i18n="problem.13" class="pb-n num">4회</strong>
+                </li>
+                <li>
+                  <span class="pb-k">03</span>
+                  <div>
+                    <h3 data-i18n="problem.14">받아 보고 실망합니다</h3>
+                    <p data-i18n="problem.15">화면과 실물의 색 차이로 생긴 CS 비율</p>
+                  </div>
+                  <strong class="pb-n num">14%</strong>
+                </li>
+                <li>
+                  <span class="pb-k">04</span>
+                  <div>
+                    <h3 data-i18n="problem.16">기존 AI도 히잡을 모릅니다</h3>
+                    <p data-i18n="problem.17">
+                      일반 진단은 히잡이 만든 그림자와 반사광까지 피부색으로 읽어 결과가 틀어집니다
+                    </p>
+                  </div>
+                  <strong class="pb-n num">ΔE 21.7</strong>
+                </li>
+              </ol>
+            </div>
+            <p data-i18n="problem.18" class="src">
+              01–03 AI 진단·AR 도입 전 측정치 · 출처: GA4, 진단 선택 로그, 파트너사 CS 티켓 · 04 예시 셀카에서 히잡
+              가장자리 피부와 실제 피부의 색 차이(CIE ΔE)
+            </p>
+            <a class="pb-next" href="#virtual-try-on"
+              ><span data-i18n="problem.19">Modestry On에서는 모든 피부톤의 고객이 직접 써 봅니다</span><span aria-hidden="true">↓</span></a
+            >
+          </div>
+        </section>
+
+        <section class="band band-paper" id="virtual-try-on">
+          <div class="wrap">
+            <div class="sec-head">
+              <p class="label">HIJAB VIRTUAL TRY-ON</p>
+              <h2 data-i18n="virtual.1">모든 피부톤에 맞춘<br />실시간 컬러 시뮬레이션</h2>
+              <p data-i18n="virtual.2" class="lead">
+                얼굴형과 피부톤이 맞는지 먼저 확인하고,<br class="m" />
+                추천 히잡을 내 얼굴에<br class="m" />
+                실시간으로 씌워 봅니다.
+              </p>
+            </div>
+            <figure class="vt-fig vt3">
+              <div class="vt-card">
+                <div class="vt-shot"><img src="assets/img/vt-guide.webp" width="640" height="801" loading="lazy" alt="머리·헤어라인·눈·턱·어깨 위치를 자동으로 잡는 가이드 화면" /></div>
+                <p><span class="pc-n">01</span><b data-i18n="virtual.3">얼굴 · 어깨 위치 확인</b></p>
+              </div>
+              <div class="vt-card">
+                <div class="vt-shot"><img src="assets/img/vt-shape.webp" width="640" height="801" loading="lazy" alt="얼굴 비율을 재어 계란형으로 판정하는 화면" /></div>
+                <p><span class="pc-n">02</span><b data-i18n="virtual.4">얼굴형 · 피부톤 매칭</b></p>
+              </div>
+              <div class="vt-card">
+                <div class="vt-shot">
+                  <img class="vt-cycle on" src="assets/img/looks/bw-02-1.webp" width="640" height="800" loading="lazy" alt="추천 히잡을 실시간으로 바꿔 쓰는 화면" />
+                  <img class="vt-cycle" src="assets/img/looks/sw-05-2.webp" width="640" height="800" loading="lazy" alt="" />
+                  <img class="vt-cycle" src="assets/img/looks/bw-05-4.webp" width="640" height="800" loading="lazy" alt="" />
+                  <img class="vt-cycle" src="assets/img/looks/sw-01-3.webp" width="640" height="800" loading="lazy" alt="" />
+                  <span class="vt-tag">LIVE TRY-ON</span>
+                </div>
+                <p><span class="pc-n">03</span><b data-i18n="virtual.5">추천 히잡 실시간 착용</b></p>
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="band band-ink" id="lab">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="lab.1" class="label">히잡 랩 · 고퀄리티 트라이온</p>
+              <h2 data-i18n="lab.2">형태와 원단, 컬러까지<br /><em>히잡을 이해하는 AI</em></h2>
+              <p data-i18n="lab.3" class="lead">
+                히잡이 얼굴을 감싸는 방식과<br class="m" />
+                원단이 떨어지는 모양까지 분석해,<br class="m" />
+                실제로 쓴 것처럼 보이는 트라이온을 만듭니다.
+              </p>
+            </div>
+            <figure class="lab-fig lab-board" aria-label="드레이프 라이브러리: 숄 5종과 바왈 5종의 두르는 방법, 새틴 원단의 질감, 실측 패턴 크기">
+              <div class="lb-bar" aria-hidden="true"><b>MODESTRY ON · DRAPE LIBRARY</b><span>FORM</span><span>FABRIC</span><span>SCALE</span><em>v1 · 10 drapes</em></div>
+              <div class="lb-grid">
+                <div class="lb-col lb-form">
+                  <p class="lb-k">01 FORM · <span data-i18n="lab.11">두르는 방법</span></p>
+                  <div class="lb-forms">
+                    <span><img src="assets/img/drape/shawl-1.webp" alt="" loading="lazy" /><i>Shoulder drape</i></span>
+                    <span><img src="assets/img/drape/shawl-2.webp" alt="" loading="lazy" /><i>Side fall</i></span>
+                    <span><img src="assets/img/drape/shawl-3.webp" alt="" loading="lazy" /><i>Chest cover</i></span>
+                    <span><img src="assets/img/drape/shawl-4.webp" alt="" loading="lazy" /><i>Loose side</i></span>
+                    <span><img src="assets/img/drape/shawl-5.webp" alt="" loading="lazy" /><i>One shoulder</i></span>
+                    <span><img src="assets/img/drape/bawal-1.webp" alt="" loading="lazy" /><i>Tied front</i></span>
+                    <span><img src="assets/img/drape/bawal-2.webp" alt="" loading="lazy" /><i>Side drape</i></span>
+                    <span><img src="assets/img/drape/bawal-3.webp" alt="" loading="lazy" /><i>Chest cover</i></span>
+                    <span><img src="assets/img/drape/bawal-4.webp" alt="" loading="lazy" /><i>Side knot</i></span>
+                    <span><img src="assets/img/drape/bawal-5.webp" alt="" loading="lazy" /><i>Neck tuck</i></span>
+                  </div>
+                  <p class="lb-note" data-i18n="lab.12">위 5종 숄 70×180cm · 아래 5종 바왈 90×90cm</p>
+                </div>
+                <div class="lb-col lb-fab">
+                  <p class="lb-k">02 FABRIC · <span data-i18n="lab.13">새틴 질감</span></p>
+                  <div class="lb-fabs">
+                    <img src="assets/img/fluid-sw-01.webp" alt="" loading="lazy" />
+                    <img src="assets/img/fluid-bw-02.webp" alt="" loading="lazy" />
+                  </div>
+                  <ul class="lb-props" aria-hidden="true">
+                    <li><span data-i18n="lab.14">광택</span><i>●●●●</i></li>
+                    <li><span data-i18n="lab.15">비침</span><i>●<em>●●●</em></i></li>
+                    <li><span data-i18n="lab.16">신축</span><i>●<em>●●●</em></i></li>
+                    <li><span data-i18n="lab.17">드레이프</span><i>●●●●</i></li>
+                  </ul>
+                </div>
+                <div class="lb-col lb-scale">
+                  <p class="lb-k">03 SCALE · <span data-i18n="lab.18">실측 패턴</span></p>
+                  <div class="lb-flats">
+                    <figure><img src="assets/img/flat-sw-01.webp" alt="" loading="lazy" /><figcaption>Shawl 70×180 cm<br />stripe 1.3 / 2.55 cm</figcaption></figure>
+                    <figure><img src="assets/img/flat-bw-02.webp" alt="" loading="lazy" /><figcaption>Bawal 90×90 cm<br />dot 3.7 mm</figcaption></figure>
+                  </div>
+                </div>
+              </div>
+            </figure>
+            <div class="lab-feat-wrap">
+              <div class="feat">
+                <div>
+                  <h3 data-i18n="lab.4">10가지 드레이프</h3>
+                  <p data-i18n="lab.5">숄 5종 · 바왈 5종, 요즘 실제로 두르는 방식 기준</p>
+                </div>
+                <div>
+                  <h3 data-i18n="lab.6">원단별 질감과 드레이프</h3>
+                  <p data-i18n="lab.7">
+                    저지, 시폰, 실크, 플리츠.<br class="m" />
+                    원단 디지털화는 고려대학교와<br class="m" />
+                    공동 개발하고 있습니다.
+                  </p>
+                </div>
+                <div>
+                  <h3 data-i18n="lab.8">퍼스널컬러 매칭</h3>
+                  <p data-i18n="lab.9">
+                    언더톤, 명도, 채도를 읽고<br class="m" />
+                    추천 컬러를 실시간으로 씌워 봅니다.
+                  </p>
+                </div>
+              </div>
+              <p data-i18n="lab.10" class="patent">
+                <b>특허 출원</b
+                ><span
+                  >히잡 착용자의 피부색에서<br class="m" />
+                  의복 반사 영향을 제거하기 위한<br class="m" />
+                  거리-방향 기반 색 보정 방법 및 장치</span
+                >
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-paper results" id="results">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="results.1" class="label">검증된 성과</p>
+              <h2 data-i18n="results.2">실제 브랜드 현장에서<br />숫자로 확인했습니다</h2>
+            </div>
+
+            <div class="rgroup">
+              <div class="rgroup-h">
+                <h3 data-i18n="results.3">AR 히잡 트라이온</h3>
+                <p data-i18n="results.4">
+                  Wardah Beauty 외 히잡 브랜드 12곳 유료 PoC ·<br class="m" />
+                  누적 체험 42,000명 · 3개월 연속 계약
+                </p>
+              </div>
+              <div class="mgrid">
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.5" class="m-name">구매 전환율</span
+                    ><span data-i18n="results.6" class="m-mult">3배</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.7">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 33.3%"></span></div>
+                      <span class="bar-value">9%</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.8">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                      <span class="bar-value">27%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.9" class="m-name">평균 체류 시간</span
+                    ><span data-i18n="results.10" class="m-mult">약 4배</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.11">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 25.3%"></span></div>
+                      <span data-i18n="results.12" class="bar-value">48초</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.13">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                      <span data-i18n="results.14" class="bar-value">3분 10초</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.15" class="m-name">색상 비교 횟수</span
+                    ><span data-i18n="results.16" class="m-mult">3.5배</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.17">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 28.6%"></span></div>
+                      <span data-i18n="results.18" class="bar-value">2회</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.19">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                      <span data-i18n="results.20" class="bar-value">7회</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.21" class="m-name">컬러 불일치 CS율</span
+                    ><span data-i18n="results.22" class="m-mult">64% 감소</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.23">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 100%"></span></div>
+                      <span class="bar-value">14%</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.24">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 35.7%"></span></div>
+                      <span class="bar-value">5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.25" class="m-name">저장·공유율</span
+                    ><span data-i18n="results.26" class="m-mult">7배</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.27">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 13.6%"></span></div>
+                      <span class="bar-value">3%</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.28">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                      <span class="bar-value">22%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="metric">
+                  <div class="m-top">
+                    <span data-i18n="results.29" class="m-name">WhatsApp 재구매 CTR</span
+                    ><span data-i18n="results.30" class="m-mult">3배</span>
+                  </div>
+                  <div class="bars">
+                    <div class="bar-row">
+                      <span data-i18n="results.31">적용 전</span>
+                      <div class="track"><span class="bar b" style="--w: 33.3%"></span></div>
+                      <span class="bar-value">4%</span>
+                    </div>
+                    <div class="bar-row">
+                      <span data-i18n="results.32">적용 후</span>
+                      <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                      <span class="bar-value">12%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rgroup">
+              <div class="rgroup-h">
+                <h3 data-i18n="results.33">AI 퍼스널컬러 진단</h3>
+                <p data-i18n="results.34">
+                  라이브커머스·팝업 8회, 총 20시간 ·<br class="m" />
+                  진단 체험 23,292명
+                </p>
+              </div>
+              <div class="rsplit">
+                <div class="photos">
+                  <figure>
+                    <img
+                      src="assets/img/popup-kiosk.webp"
+                      width="800"
+                      height="998"
+                      loading="lazy"
+                      alt="오프라인 팝업에서 AR 키오스크로 진단을 받는 모습"
+                    />
+                    <figcaption data-i18n="results.35">오프라인 팝업 AR 키오스크</figcaption>
+                  </figure>
+                  <figure class="contain">
+                    <img
+                      src="assets/img/live-commerce.webp"
+                      width="330"
+                      height="558"
+                      loading="lazy"
+                      alt="라이브커머스 방송 중 진단 페이지를 띄운 휴대폰 화면"
+                    />
+                    <figcaption data-i18n="results.36">라이브커머스 진단 페이지</figcaption>
+                  </figure>
+                </div>
+                <div class="mstack">
+                  <div class="metric">
+                    <div class="m-top">
+                      <span data-i18n="results.37" class="m-name">구매 전환율</span
+                      ><span data-i18n="results.38" class="m-mult">+40%p</span>
+                    </div>
+                    <div class="bars">
+                      <div class="bar-row">
+                        <span data-i18n="results.39">적용 전</span>
+                        <div class="track"><span class="bar b" style="--w: 44.4%"></span></div>
+                        <span class="bar-value">32%</span>
+                      </div>
+                      <div class="bar-row">
+                        <span data-i18n="results.40">적용 후</span>
+                        <div class="track"><span class="bar a" style="--w: 100%"></span></div>
+                        <span class="bar-value">72%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="metric">
+                    <div class="m-top">
+                      <span data-i18n="results.41" class="m-name">이탈률</span
+                      ><span data-i18n="results.42" class="m-mult">−48%p</span>
+                    </div>
+                    <div class="bars">
+                      <div class="bar-row">
+                        <span data-i18n="results.43">적용 전</span>
+                        <div class="track"><span class="bar b" style="--w: 100%"></span></div>
+                        <span class="bar-value">68%</span>
+                      </div>
+                      <div class="bar-row">
+                        <span data-i18n="results.44">적용 후</span>
+                        <div class="track"><span class="bar a" style="--w: 29.4%"></span></div>
+                        <span class="bar-value">20%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="metric">
+                    <div class="m-top">
+                      <span data-i18n="results.45" class="m-name">구매 결정 시간</span
+                      ><span data-i18n="results.46" class="m-mult">3배 단축</span>
+                    </div>
+                    <div class="bars">
+                      <div class="bar-row">
+                        <span data-i18n="results.47">적용 전</span>
+                        <div class="track"><span class="bar b" style="--w: 100%"></span></div>
+                        <span data-i18n="results.48" class="bar-value">3분</span>
+                      </div>
+                      <div class="bar-row">
+                        <span data-i18n="results.49">적용 후</span>
+                        <div class="track"><span class="bar a" style="--w: 33.3%"></span></div>
+                        <span data-i18n="results.50" class="bar-value">1분</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p data-i18n="results.51" class="src">
+              출처: GA4, AR 위젯 로그, CS 티켓, 결제 로그, 저장·공유 로그, WhatsApp 리포트
+            </p>
+          </div>
+        </section>
+
+        <section class="band band-ink" id="data">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="data.1" class="label">고객 데이터</p>
+              <h2 data-i18n="data.2">
+                트라이온 한 번이 곧<br /><em class="hl"
+                  >브랜드의<br class="m" />
+                  고객 데이터</em
+                >가 됩니다
+              </h2>
+              <p data-i18n="data.3" class="lead">
+                어떤 얼굴의 고객이 어떤 색에 오래 머물고,<br class="m" />
+                무엇을 다시 써보고,<br class="m" />
+                결국 무엇을 샀는지까지 남습니다.
+              </p>
+            </div>
+            <div class="dash-grid">
+              <figure class="dash">
+                <div class="win-bar" aria-hidden="true">
+                  <i></i><i></i><i></i><span data-i18n="data.4">Modestry On Console · 고객 인사이트</span
+                  ><em data-i18n="data.5">최근 30일</em>
+                </div>
+                <div class="dash-body" aria-hidden="true">
+                  <div class="kpis">
+                    <div><span data-i18n="data.6">트라이온 체험</span><b class="num">42,000</b></div>
+                    <div><span data-i18n="data.7">퍼스널컬러 진단</span><b class="num">23,292</b></div>
+                    <div><span data-i18n="data.8">구매 전환율</span><b class="num">27%</b></div>
+                    <div><span data-i18n="data.9">평균 체류</span><b data-i18n="data.10" class="num">3분 10초</b></div>
+                  </div>
+                  <div class="dash-row">
+                    <div class="panel">
+                      <h4 data-i18n="data.11">퍼스널컬러 분포</h4>
+                      <ul class="hbars">
+                        <li>
+                          <span data-i18n="data.12">가을 웜</span><span class="tr"><i style="width: 100%"></i></span
+                          ><b class="num">31%</b>
+                        </li>
+                        <li>
+                          <span data-i18n="data.13">봄 웜</span><span class="tr"><i style="width: 87%"></i></span
+                          ><b class="num">27%</b>
+                        </li>
+                        <li>
+                          <span data-i18n="data.14">여름 쿨</span><span class="tr"><i style="width: 77%"></i></span
+                          ><b class="num">24%</b>
+                        </li>
+                        <li>
+                          <span data-i18n="data.15">겨울 쿨</span><span class="tr"><i style="width: 58%"></i></span
+                          ><b class="num">18%</b>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="panel">
+                      <h4 data-i18n="data.16">색상별 평균 체류 시간</h4>
+                      <ul class="hbars">
+                        <li>
+                          <span><em style="background: #8c9b9e"></em>Blue Gray</span
+                          ><span class="tr"><i style="width: 100%"></i></span><b class="num">4:12</b>
+                        </li>
+                        <li>
+                          <span><em style="background: #a58c8c"></em>Dusty Mauve</span
+                          ><span class="tr"><i style="width: 90%"></i></span><b class="num">3:48</b>
+                        </li>
+                        <li>
+                          <span><em style="background: #e7e3d7"></em>Ivory Stripe</span
+                          ><span class="tr"><i style="width: 79%"></i></span><b class="num">3:20</b>
+                        </li>
+                        <li>
+                          <span><em style="background: #999b83"></em>Olive Greige</span
+                          ><span class="tr"><i style="width: 69%"></i></span><b class="num">2:55</b>
+                        </li>
+                        <li>
+                          <span><em style="background: #2b2a28"></em>Near Black</span
+                          ><span class="tr"><i style="width: 60%"></i></span><b class="num">2:31</b>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="panel">
+                    <h4 data-i18n="data.17">고객 세그먼트</h4>
+                    <table class="seg-t">
+                      <thead>
+                        <tr>
+                          <th data-i18n="data.18">세그먼트</th>
+                          <th data-i18n="data.19">고객 수</th>
+                          <th data-i18n="data.20">선호 컬러</th>
+                          <th data-i18n="data.21">전환율</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td data-i18n="data.22">가을 웜 · 계란형</td>
+                          <td class="num">3,420</td>
+                          <td><em style="background: #8c9b9e"></em>Blue Gray</td>
+                          <td class="num">31%</td>
+                        </tr>
+                        <tr>
+                          <td data-i18n="data.23">봄 웜 · 둥근형</td>
+                          <td class="num">2,870</td>
+                          <td><em style="background: #a58c8c"></em>Dusty Mauve</td>
+                          <td class="num">28%</td>
+                        </tr>
+                        <tr>
+                          <td data-i18n="data.24">여름 쿨 · 긴 얼굴형</td>
+                          <td class="num">2,410</td>
+                          <td><em style="background: #999b83"></em>Olive Greige</td>
+                          <td class="num">24%</td>
+                        </tr>
+                        <tr>
+                          <td data-i18n="data.25">겨울 쿨 · 각진형</td>
+                          <td class="num">1,960</td>
+                          <td><em style="background: #2b2a28"></em>Near Black</td>
+                          <td class="num">22%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="insight">
+                    <b data-i18n="data.26">수요 예측</b
+                    ><span data-i18n="data.27"
+                      >다음 달 Blue Gray 도트 바왈 수요 <strong class="num">+38%</strong> 예상 · 추가 생산을 검토하세요</span
+                    >
+                  </div>
+                </div>
+              </figure>
+              <figure class="mkt">
+                <div class="win-bar" aria-hidden="true">
+                  <i></i><i></i><i></i><span data-i18n="data.28">마케팅 패널 · 캠페인 만들기</span>
+                </div>
+                <div class="mkt-body" aria-hidden="true">
+                  <div class="mk-f">
+                    <span data-i18n="data.29" class="mk-k">타깃</span>
+                    <div data-i18n="data.30" class="mk-chips">
+                      <span>여름 쿨</span><span>계란형</span><span>Blue Gray 3회 이상 착용</span>
+                    </div>
+                    <p data-i18n="data.31" class="mk-n">대상 고객 <b class="num">3,420명</b></p>
+                  </div>
+                  <div class="mk-f">
+                    <span data-i18n="data.32" class="mk-k">채널</span>
+                    <div class="mk-ch">
+                      <span class="on">WhatsApp</span><span>Instagram</span><span data-i18n="data.33">이메일</span>
+                    </div>
+                  </div>
+                  <div class="mk-f">
+                    <span data-i18n="data.34" class="mk-k">메시지 미리보기</span>
+                    <div class="mk-msg">
+                      <img src="assets/img/msg-bluegray.webp" width="480" height="600" alt="" loading="lazy" />
+                      <p data-i18n="data.35">
+                        Blue Gray가 잘 어울리는 고객님께,<br class="m" />
+                        새 도트 바왈 컬렉션을 먼저 보여드려요.
+                      </p>
+                      <span data-i18n="data.36">내 얼굴에 써 보기 →</span>
+                    </div>
+                  </div>
+                  <div class="mk-f mk-perf">
+                    <span data-i18n="data.37" class="mk-k">예상 클릭률</span>
+                    <p><b class="num">4% → 12%</b><span data-i18n="data.38">맞춤 이미지 적용 시</span></p>
+                  </div>
+                  <span data-i18n="data.39" class="mk-btn">캠페인 보내기</span>
+                </div>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-paper" id="realtime">
+          <div class="wrap">
+            <div class="rt">
+              <div class="rt-copy">
+                <p class="label">REAL-TIME HIJAB SHOPPING</p>
+                <h2 data-i18n="realtime.1">
+                  실시간으로 새로워지는<br class="m" />
+                  히잡 쇼핑
+                </h2>
+                <p data-i18n="realtime.2" class="rt-p">
+                  고객이 사기 전에 제품이 자기 얼굴에<br class="m" />
+                  어떻게 보이는지 정확히 확인할 수 있으면,<br class="m" />
+                  쇼핑이 달라집니다.<br class="m" />
+                  더 오래 머물고, 더 많이 둘러보고,<br class="m" />
+                  확신을 갖고 구매합니다.<br class="m" />
+                  Modestry On의 AI와 AR 기술은<br class="m" />
+                  히잡 착용 환경에 맞춘 퍼스널컬러 진단,<br class="m" />
+                  히잡 가상 착용, 개인화 추천을<br class="m" />
+                  휴대폰 웹에서 앱 설치 없이 제공합니다.
+                </p>
+              </div>
+              <dl class="rt-stats">
+                <div>
+                  <dt data-i18n="realtime.3">더 오래 머뭅니다</dt>
+                  <dd>
+                    <span data-i18n="realtime.4" class="num">48초 → 3분 10초</span
+                    ><small data-i18n="realtime.5">평균 체류 시간</small>
+                  </dd>
+                </div>
+                <div>
+                  <dt data-i18n="realtime.6">더 많이 둘러봅니다</dt>
+                  <dd>
+                    <span data-i18n="realtime.7" class="num">2회 → 7회</span
+                    ><small data-i18n="realtime.8">색상 비교 횟수</small>
+                  </dd>
+                </div>
+                <div>
+                  <dt data-i18n="realtime.9">확신을 갖고 삽니다</dt>
+                  <dd><span class="num">9% → 27%</span><small data-i18n="realtime.10">구매 전환율</small></dd>
+                </div>
+              </dl>
+            </div>
+            <p data-i18n="realtime.11" class="src rt-src">AR 트라이온 적용 전후 비교 · 파트너사 유료 PoC 기준</p>
+            <figure class="rt-fig">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="assets/img/hero-skin-tone.webp"
+                width="1225"
+                height="862"
+                alt="피부톤이 다른 세 여성에게 각자의 피부톤에 맞는 히잡 컬러를 추천하는 화면"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="band-ink lead-band" id="quick-inquiry">
+          <div class="wrap lead-in">
+            <div class="lead-copy">
+              <p data-i18n="quickInquiry.1" class="lead-h">Modestry On 도입을 검토하고 계신가요?</p>
+              <p data-i18n="quickInquiry.2" class="lead-s">
+                연락처를 남겨 주시면<br class="m" />
+                담당자가 1영업일 안에 연락드립니다.
+              </p>
+            </div>
+            <form class="lead-form js-inquiry" data-source="quick-inquiry" novalidate>
+              <label class="fld"
+                ><span>Name / Company</span
+                ><input name="name" type="text" autocomplete="organization" placeholder="이름 / 회사명" required
+              /></label>
+              <label class="fld"
+                ><span>Phone #</span
+                ><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+82 10-0000-0000"
+              /></label>
+              <label class="fld"
+                ><span>Email</span
+                ><input name="email" type="email" autocomplete="email" placeholder="name@company.com" required
+              /></label>
+              <button data-i18n="quickInquiry.3" type="submit" class="btn btn-grad">문의 남기기</button>
+              <p class="form-msg" role="status"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+
+      <div class="view" data-view-panel="outfit-try-on" hidden>
+        <section class="band band-paper of-hero" id="outfit">
+          <div class="wrap of-hero-in">
+            <div class="of-copy">
+              <p class="label of-eyebrow">
+                <span data-i18n="outfitHero.1" class="pill dev">개발 중</span>OUTFIT TRY ON
+              </p>
+              <h1 data-i18n="outfitHero.2" class="of-h1">
+                히잡부터 아웃핏까지,<br /><em>한 번에 입어보는</em><br class="m" />
+                풀룩 트라이온
+              </h1>
+              <p data-i18n="outfitHero.3" class="lead">
+                무슬림 여성은 히잡을 먼저 정하고,<br class="m" />
+                그 히잡에 맞춰 옷을 고릅니다.<br class="m" />
+                Modestry On 아웃핏 트라이온은<br class="m" />
+                히잡을 쓴 실제 모습 위에 옷을 입혀,<br class="m" />
+                핏과 컬러 조합을 한 화면에서 확인하게 합니다.
+              </p>
+              <div class="ctas">
+                <a data-i18n="outfitHero.4" class="btn btn-dark" href="#contact">도입 상담하기</a>
+                <a data-i18n="outfitHero.5" class="btn btn-ghost" href="#of-how">작동 방식 보기</a>
+              </div>
+            </div>
+            <figure class="of-mock" id="of-mock" aria-label="풀룩 트라이온 화면 콘셉트">
+              <div class="of-mock-photo">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/img/look-ploum.webp"
+                  width="864"
+                  height="1152"
+                  alt="스트라이프 새틴 숄을 두르고 화이트 셔츠, 브라운 레더 재킷, 블랙 와이드 팬츠를 입은 풀룩"
+                />
+                <svg class="of-hl" viewBox="0 0 864 1152" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <path class="of-dim" fill-rule="evenodd" d=""></path>
+                  <path class="of-line" fill-rule="evenodd" d=""></path>
+                </svg>
+                <span class="of-tag" id="of-tag">히잡 · 새틴 숄 스트라이프</span>
+                <span class="of-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              </div>
+              <div class="of-mock-side">
+                <p data-i18n="outfitHero.6" class="of-mock-h">오늘의 풀룩</p>
+                <ul class="of-items">
+                  <li data-part="hijab">
+                    <span class="sw-lg" style="background: #e7e3d7"></span>
+                    <div data-i18n="outfitHero.7"><b>히잡</b><span>Ploum 새틴 숄 · Dark Brown Stripe</span></div>
+                    <span class="of-badge">고정</span>
+                  </li>
+                  <li data-part="top">
+                    <span class="sw-lg" style="background: #f2f1ee"></span>
+                    <div data-i18n="outfitHero.8"><b>상의</b><span>화이트 셔츠 · White</span></div>
+                    <span class="of-badge fit">잘 어울림</span>
+                  </li>
+                  <li data-part="bottom">
+                    <span class="sw-lg" style="background: #1c1c1e"></span>
+                    <div data-i18n="outfitHero.9"><b>하의</b><span>와이드 슬랙스 · Black</span></div>
+                    <span class="of-badge fit">잘 어울림</span>
+                  </li>
+                  <li data-part="outer">
+                    <span class="sw-lg" style="background: #4a3328"></span>
+                    <div data-i18n="outfitHero.10"><b>아우터</b><span>레더 재킷 · Brown</span></div>
+                    <span class="of-badge fit">잘 어울림</span>
+                  </li>
+                </ul>
+                <span data-i18n="outfitHero.11" class="of-mock-cta">룩 전체 장바구니 담기</span>
+              </div>
+              <figcaption data-i18n="outfitHero.12" class="of-mock-note">
+                개발 중인 화면 콘셉트입니다. 상품과 컬러는 예시입니다.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="band band-sand" id="of-why">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="outfitWhy.1" class="label">왜 히잡이 먼저일까요</p>
+              <h2 data-i18n="outfitWhy.2">무슬림 여성의 패션과 뷰티는<br /><em>히잡에서 시작됩니다</em></h2>
+              <p data-i18n="outfitWhy.3" class="lead">
+                옷의 핏과 컬러는 히잡을 쓴 모습으로 봐야<br class="m" />
+                제대로 판단할 수 있습니다.
+              </p>
+            </div>
+            <div class="of-why-grid">
+              <article class="of-card">
+                <div
+                  class="of-vis forms-row"
+                  role="img"
+                  aria-label="숄더 드레이프, 사이드 폴, 체스트 커버, 타이드 프론트 등 두르는 방법에 따라 달라지는 히잡 실루엣"
+                >
+                  <img
+                    src="assets/img/form-1.webp"
+                    width="420"
+                    height="438"
+                    loading="lazy"
+                    decoding="async"
+                    alt=""
+                  /><img src="assets/img/form-2.webp" width="420" height="438" loading="lazy" alt="" /><img
+                    src="assets/img/form-3.webp"
+                    width="420"
+                    height="438"
+                    loading="lazy"
+                    alt=""
+                  /><img src="assets/img/form-4.webp" width="420" height="438" loading="lazy" alt="" /><img
+                    src="assets/img/form-5.webp"
+                    width="420"
+                    height="438"
+                    loading="lazy"
+                    alt=""
+                  />
+                </div>
+                <div class="of-card-b">
+                  <h3 data-i18n="outfitWhy.4">히잡이 실루엣을 바꿉니다</h3>
+                  <p data-i18n="outfitWhy.5">
+                    히잡의 길이와 드레이프가<br class="m" />
+                    어깨와 가슴 라인을 덮기 때문에,<br class="m" />
+                    같은 옷도 어떤 히잡을 쓰느냐에 따라<br class="m" />
+                    전혀 다르게 보입니다.
+                  </p>
+                </div>
+              </article>
+              <article class="of-card">
+                <div class="of-vis">
+                  <div class="pair" role="img" aria-label="블루 그레이 히잡을 기준으로 옷 컬러를 고르는 예시">
+                    <span data-i18n="outfitWhy.6" class="pair-base">히잡<br />Blue Gray</span>
+                    <div class="pair-opts">
+                      <span class="opt"
+                        ><i style="background: #ede3d3"></i>Ivory<em data-i18n="outfitWhy.7" class="yes"
+                          >잘 어울림</em
+                        ></span
+                      >
+                      <span class="opt"
+                        ><i style="background: #9c8574"></i>Taupe<em data-i18n="outfitWhy.8" class="yes"
+                          >잘 어울림</em
+                        ></span
+                      >
+                      <span class="opt"
+                        ><i style="background: #d24a3c"></i>Tomato<em data-i18n="outfitWhy.9" class="no"
+                          >대비 강함</em
+                        ></span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="of-card-b">
+                  <h3 data-i18n="outfitWhy.10">컬러는 히잡을 기준으로 맞춥니다</h3>
+                  <p data-i18n="outfitWhy.11">
+                    얼굴 가까이에 있는 히잡 색이 기준이 되고,<br class="m" />
+                    옷은 그 색과 어울리는 조합으로 고릅니다.<br class="m" />
+                    퍼스널컬러 진단이 이 기준을 잡아줍니다.
+                  </p>
+                </div>
+              </article>
+              <article class="of-card">
+                <div class="of-vis">
+                  <svg
+                    width="250"
+                    height="150"
+                    viewBox="0 0 250 150"
+                    role="img"
+                    aria-label="히잡 없는 모델 기준 트라이온과 히잡을 쓴 모습 기준 트라이온 비교"
+                  >
+                    <g fill="none" stroke="#9A9AA4" stroke-width="1.6" stroke-linejoin="round">
+                      <circle cx="62" cy="38" r="17"></circle>
+                      <path d="M46 34c2-12 30-12 32 0"></path>
+                      <path d="M30 140l6-62c2-14 12-20 26-20s24 6 26 20l6 62z"></path>
+                    </g>
+                    <g fill="none" stroke="#0B0B0E" stroke-width="1.6" stroke-linejoin="round">
+                      <path
+                        d="M188 14c-14 0-24 10-24 24 0 8 3 14 7 19-10 4-16 12-17 24l-6 59h80l-6-59c-1-12-7-20-17-24 4-5 7-11 7-19 0-14-10-24-24-24z"
+                        fill="#E9E1EE"
+                      ></path>
+                      <ellipse cx="188" cy="40" rx="11" ry="14" fill="#FFFFFF"></ellipse>
+                    </g>
+                    <line x1="125" y1="18" x2="125" y2="140" stroke="#E2E2E7" stroke-width="1"></line>
+                  </svg>
+                  <div data-i18n="outfitWhy.12" class="vs-lbl" aria-hidden="true">
+                    <span>일반 트라이온</span><span>Modestry On</span>
+                  </div>
+                </div>
+                <div class="of-card-b">
+                  <h3 data-i18n="outfitWhy.13">일반 아웃핏 트라이온은 히잡을 고려하지 않습니다</h3>
+                  <p data-i18n="outfitWhy.14">
+                    히잡을 쓰지 않은 모델을 기준으로<br class="m" />
+                    만든 트라이온으로는,<br class="m" />
+                    히잡 착용자가 실제로 입었을 때의<br class="m" />
+                    모습을 확인하기 어렵습니다.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-paper" id="of-how">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="outfitHow.1" class="label">작동 방식</p>
+              <h2 data-i18n="outfitHow.2">히잡 레이어 위에<br />아웃핏을 겹칩니다</h2>
+              <p data-i18n="outfitHow.3" class="lead">
+                히잡 트라이온이 쌓아 둔<br class="m" />
+                진단 결과에서 출발해,<br class="m" />
+                히잡과 옷이 겹치는 부분까지 계산해<br class="m" />
+                전체 룩을 만듭니다.
+              </p>
+            </div>
+            <div class="of-how-grid">
+              <ol class="steps">
+                <li>
+                  <div>
+                    <h3 data-i18n="outfitHow.4">진단 불러오기</h3>
+                    <p data-i18n="outfitHow.5">얼굴형, 피부톤, 퍼스널컬러 진단 결과를 그대로 가져옵니다.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3 data-i18n="outfitHow.6">히잡 레이어 고정</h3>
+                    <p data-i18n="outfitHow.7">
+                      고객이 고른 히잡의<br class="m" />
+                      형태, 원단, 컬러를 먼저 입힙니다.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3 data-i18n="outfitHow.8">아웃핏 레이어 합성</h3>
+                    <p data-i18n="outfitHow.9">
+                      상의, 하의, 아우터를 입히고 히잡 드레이프와 겹치는 영역을 자연스럽게 처리합니다.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <h3 data-i18n="outfitHow.10">풀룩 추천과 비교</h3>
+                    <p data-i18n="outfitHow.11">
+                      히잡 컬러와 어울리는 코디를 추천하고,<br class="m" />
+                      두 가지 룩을 나란히 비교합니다.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <div class="layers" role="group" aria-label="풀룩 트라이온 레이어">
+                <div class="layer">
+                  <div class="layer-thumb">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      src="assets/img/avatar-model.webp"
+                      width="240"
+                      height="240"
+                      alt=""
+                    />
+                  </div>
+                  <div class="lt">
+                    <span class="ln">LAYER 1</span>
+                    <h3 data-i18n="outfitHow.12">얼굴 · 피부 · 퍼스널컬러</h3>
+                    <span data-i18n="outfitHow.13" class="pill live">제공 중</span>
+                  </div>
+                </div>
+                <span class="plus" aria-hidden="true">+</span>
+                <div class="layer">
+                  <div class="layer-thumb forms">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      src="assets/img/form-1.webp"
+                      width="420"
+                      height="438"
+                      alt=""
+                    />
+                  </div>
+                  <div class="lt">
+                    <span class="ln">LAYER 2</span>
+                    <h3 data-i18n="outfitHow.14">히잡 · 형태 · 원단 · 컬러</h3>
+                    <span data-i18n="outfitHow.15" class="pill live">제공 중</span>
+                  </div>
+                </div>
+                <span class="plus" aria-hidden="true">+</span>
+                <div class="layer dev">
+                  <div class="layer-thumb">
+                    <svg
+                      width="54"
+                      height="76"
+                      viewBox="0 0 54 76"
+                      fill="none"
+                      stroke="#5A5A64"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M27 4c-7 0-11 5-11 11 0 5 2 8 4 10-6 2-9 6-10 12l-4 35h42l-4-35c-1-6-4-10-10-12 2-2 4-5 4-10 0-6-4-11-11-11z"
+                      ></path>
+                      <path d="M20 25c2 2 4.5 3 7 3s5-1 7-3"></path>
+                    </svg>
+                  </div>
+                  <div class="lt">
+                    <span class="ln">LAYER 3</span>
+                    <h3 data-i18n="outfitHow.16">아웃핏 · 상의 · 하의 · 아우터</h3>
+                    <span data-i18n="outfitHow.17" class="pill dev">개발 중</span>
+                  </div>
+                </div>
+                <div class="equals">
+                  <span aria-hidden="true">=</span><span data-i18n="outfitHow.18">히잡을 쓴 그대로의 전체 룩</span>
+                </div>
+              </div>
+            </div>
+            <p data-i18n="outfitHow.19" class="src of-note">
+              개발 중인 처리 흐름이며,<br class="m" />
+              세부 단계는 개발 과정에서 바뀔 수 있습니다.
+            </p>
+          </div>
+        </section>
+
+        <section class="band band-ink" id="of-features">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="outfitFeatures.1" class="label">주요 기능 · 개발 중</p>
+              <h2 data-i18n="outfitFeatures.2">고르고, 맞춰 보고,<br /><em>한 번에 담습니다</em></h2>
+            </div>
+            <div class="of-feat">
+              <article class="of-f">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#262823"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="8" cy="9" r="4"></circle>
+                  <circle cx="16" cy="9" r="4"></circle>
+                  <circle cx="12" cy="16" r="4"></circle>
+                </svg>
+                <h3 data-i18n="outfitFeatures.3">히잡 기준 컬러 코디</h3>
+                <p data-i18n="outfitFeatures.4">
+                  퍼스널컬러 팔레트와 히잡 색을 기준으로 상의와 하의의 컬러 조합을 추천합니다.
+                </p>
+              </article>
+              <article class="of-f">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#262823"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M9 3h6l4 4-2 3v11H7V10L5 7z"></path>
+                  <path d="M7 14h10"></path>
+                </svg>
+                <h3 data-i18n="outfitFeatures.5">커버리지 확인</h3>
+                <p data-i18n="outfitFeatures.6">
+                  소매 길이, 기장, 여유 핏을<br class="m" />
+                  히잡과 함께 보고,<br class="m" />
+                  원하는 만큼 가려지는지 확인합니다.
+                </p>
+              </article>
+              <article class="of-f">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#262823"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M12 4v16"></path>
+                </svg>
+                <h3 data-i18n="outfitFeatures.7">룩 비교와 공유</h3>
+                <p data-i18n="outfitFeatures.8">
+                  두 가지 룩을 나란히 비교하고,<br class="m" />
+                  마음에 드는 룩을 저장하거나 WhatsApp으로 공유합니다.
+                </p>
+              </article>
+              <article class="of-f">
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#262823"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M3 9h18l-2 11H5L3 9z"></path>
+                  <path d="M8 9l4-6 4 6"></path>
+                </svg>
+                <h3 data-i18n="outfitFeatures.9">세트로 한 번에 담기</h3>
+                <p data-i18n="outfitFeatures.10">
+                  착용해 본 히잡과 옷을 하나의 룩으로 묶어 한 번에 장바구니에 담습니다.
+                </p>
+              </article>
+            </div>
+            <div class="of-cats">
+              <span data-i18n="outfitFeatures.11" class="of-cats-k">지원 예정 카테고리</span>
+              <div data-i18n="outfitFeatures.12" class="chips">
+                <span>아바야</span><span>원피스</span><span>튜닉</span><span>블라우스</span><span>롱스커트</span
+                ><span>와이드 팬츠</span><span>카디건</span><span>아우터</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-sand" id="of-brands">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="outfitBrands.1" class="label">브랜드가 얻는 것</p>
+              <h2 data-i18n="outfitBrands.2">히잡 한 장에서 시작해<br />전체 룩으로 판매를 넓힙니다</h2>
+            </div>
+            <div class="of-cols">
+              <div>
+                <h3 data-i18n="outfitBrands.3">세트 판매</h3>
+                <p data-i18n="outfitBrands.4">
+                  히잡과 어울리는 옷을 함께 보여줘,<br class="m" />
+                  히잡과 의류를 묶어 파는<br class="m" />
+                  크로스셀 기회를 만듭니다.
+                </p>
+              </div>
+              <div>
+                <h3 data-i18n="outfitBrands.5">카테고리 확장</h3>
+                <p data-i18n="outfitBrands.6">
+                  히잡 브랜드는 의류로,<br class="m" />
+                  의류 브랜드는 히잡으로<br class="m" />
+                  상품군을 넓힐 수 있습니다.
+                </p>
+              </div>
+              <div>
+                <h3 data-i18n="outfitBrands.7">코디 데이터</h3>
+                <p data-i18n="outfitBrands.8">
+                  어떤 히잡 컬러에 어떤 옷이<br class="m" />
+                  함께 선택되고 구매되는지 쌓여,<br class="m" />
+                  다음 시즌 기획과 MD에 쓰입니다.
+                </p>
+              </div>
+            </div>
+            <div class="callout of-callout">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#262823"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16"></path>
+                <path d="M14 6l6 6-6 6"></path>
+              </svg>
+              <p data-i18n="outfitBrands.9">
+                이미 히잡 트라이온을 쓰는 브랜드라면,<br class="m" />
+                같은 진단 데이터와 연동 구조 위에<br class="m" />
+                아웃핏을 더하는 것을 목표로<br class="m" />
+                개발하고 있습니다.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-paper" id="of-road">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="outfitRoadmap.1" class="label">로드맵</p>
+              <h2 data-i18n="outfitRoadmap.2">히잡에서 풀룩으로,<br />그리고 패션·뷰티 플랫폼으로</h2>
+            </div>
+            <ol class="of-road">
+              <li class="rs now">
+                <span class="rs-k">STEP 1</span><span data-i18n="outfitRoadmap.3" class="pill live">제공 중</span>
+                <h3 data-i18n="outfitRoadmap.4">히잡 트라이온 + 퍼스널컬러 진단</h3>
+                <p data-i18n="outfitRoadmap.5">
+                  얼굴형, 피부톤, 퍼스널컬러 진단과<br class="m" />
+                  고퀄리티 히잡 착용
+                </p>
+              </li>
+              <li class="rs">
+                <span class="rs-k">STEP 2</span><span data-i18n="outfitRoadmap.6" class="pill dev">개발 중</span>
+                <h3 data-i18n="outfitRoadmap.7">상의 · 원피스 · 아바야 트라이온</h3>
+                <p data-i18n="outfitRoadmap.8">히잡 레이어 위에 상반신 의류를 겹쳐 입기</p>
+              </li>
+              <li class="rs">
+                <span class="rs-k">STEP 3</span><span data-i18n="outfitRoadmap.9" class="pill plan">계획</span>
+                <h3 data-i18n="outfitRoadmap.10">하의 · 아우터까지 풀룩</h3>
+                <p data-i18n="outfitRoadmap.11">전신 코디와 히잡·의류 세트 추천</p>
+              </li>
+              <li class="rs">
+                <span class="rs-k">STEP 4</span><span data-i18n="outfitRoadmap.12" class="pill goal">목표</span>
+                <h3 data-i18n="outfitRoadmap.13">무슬림 여성 패션·뷰티 플랫폼</h3>
+                <p data-i18n="outfitRoadmap.14">히잡, 의류, 뷰티를 하나로 잇는 개인화 쇼핑</p>
+              </li>
+            </ol>
+            <p data-i18n="outfitRoadmap.15" class="src of-note">
+              의류 원단의 질감은 고려대학교와 함께 개발 중인 원단 디지털화 기술로 표현하는 것을 목표로 합니다.
+            </p>
+          </div>
+        </section>
+
+        <section class="band band-sand" id="of-faq">
+          <div class="wrap of-faq-in">
+            <div class="sec-head">
+              <p data-i18n="outfitFaq.1" class="label">자주 묻는 질문</p>
+              <h2 data-i18n="outfitFaq.2">아웃핏 트라이온 도입 전에<br />많이 묻는 것들</h2>
+            </div>
+            <div class="faq">
+              <details open>
+                <summary data-i18n="outfitFaq.3">언제부터 쓸 수 있나요?</summary>
+                <p data-i18n="outfitFaq.4">
+                  아웃핏 트라이온은 개발 중입니다.<br class="m" />
+                  출시 일정은 도입 상담에서<br class="m" />
+                  브랜드 상황에 맞춰 안내해 드립니다.
+                </p>
+              </details>
+              <details>
+                <summary data-i18n="outfitFaq.5">히잡 트라이온 없이 아웃핏만 쓸 수 있나요?</summary>
+                <p data-i18n="outfitFaq.6">
+                  아웃핏 트라이온은 히잡 트라이온 위에서<br class="m" />
+                  동작하도록 설계하고 있습니다.<br class="m" />
+                  히잡을 쓴 모습 그대로<br class="m" />
+                  전체 핏을 보여주기 위해서입니다.
+                </p>
+              </details>
+              <details>
+                <summary data-i18n="outfitFaq.7">어떤 의류부터 지원하나요?</summary>
+                <p data-i18n="outfitFaq.8">
+                  아바야, 원피스, 튜닉 같은 상반신 중심의<br class="m" />
+                  모디스트 웨어부터 시작해<br class="m" />
+                  하의와 아우터로 넓혀 갈 계획입니다.
+                </p>
+              </details>
+              <details>
+                <summary data-i18n="outfitFaq.9">우리 상품으로 먼저 테스트해 볼 수 있나요?</summary>
+                <p data-i18n="outfitFaq.10">
+                  상품 이미지와 컬러 정보를 보내주시면<br class="m" />
+                  테스트 범위를 함께 정해 드립니다.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="band-ink next-band">
+          <div class="wrap next-in">
+            <p data-i18n="outfitCta.1">Modestry On 도입을 검토하고 계신가요?</p>
+            <a data-i18n="outfitCta.2" class="btn btn-soft" href="#contact">도입문의 바로가기 →</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="view" data-view-panel="contact" hidden>
+        <section class="band band-paper" id="integrate">
+          <div class="wrap">
+            <div class="sec-head">
+              <p data-i18n="integration.1" class="label">도입 방법</p>
+              <h2 data-i18n="integration.2">지금 운영 중인 커머스에<br />그대로 붙입니다</h2>
+            </div>
+            <div class="cgrid">
+              <article class="chan">
+                <div class="chan-vis">
+                  <div class="mock-btn" aria-hidden="true">
+                    <span data-i18n="integration.3" class="m1">장바구니 담기</span><span class="m2">◉ LIVE TRY-ON</span>
+                  </div>
+                </div>
+                <div class="chan-b">
+                  <h3 data-i18n="integration.4">자사몰 상품 상세</h3>
+                  <p data-i18n="integration.5">
+                    구매 버튼 아래<br class="m" />
+                    LIVE TRY-ON 버튼으로 연동합니다.<br class="m" />
+                    SDK는 준비 중입니다.
+                  </p>
+                </div>
+              </article>
+              <article class="chan">
+                <div class="chan-vis contain">
+                  <img src="assets/img/live-commerce.webp" width="330" height="558" loading="lazy" alt="" />
+                </div>
+                <div class="chan-b">
+                  <h3 data-i18n="integration.6">라이브커머스</h3>
+                  <p data-i18n="integration.7">
+                    방송 중 진단 링크 하나로<br class="m" />
+                    시청자가 바로 자기 컬러를 확인합니다.
+                  </p>
+                </div>
+              </article>
+              <article class="chan">
+                <div class="chan-vis">
+                  <img src="assets/img/popup-kiosk.webp" width="800" height="998" loading="lazy" alt="" />
+                </div>
+                <div class="chan-b">
+                  <h3 data-i18n="integration.8">오프라인 팝업</h3>
+                  <p data-i18n="integration.9">
+                    AR 키오스크로 매장에서도<br class="m" />
+                    같은 진단과 착용을 제공합니다.
+                  </p>
+                </div>
+              </article>
+              <article class="chan">
+                <div class="chan-vis">
+                  <div class="bubble" aria-hidden="true">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      src="assets/img/tryon-bubble.webp"
+                      width="640"
+                      height="800"
+                      alt=""
+                    /><span data-i18n="integration.10">Blue Gray가 잘 어울리는 고객님께 추천해요</span
+                    ><em data-i18n="integration.11">상품 보기</em>
+                  </div>
+                </div>
+                <div class="chan-b">
+                  <h3 data-i18n="integration.12">WhatsApp 프로모션</h3>
+                  <p data-i18n="integration.13">
+                    착용 데이터로 고객별 맞춤<br class="m" />
+                    프로모션 이미지를 만들어 보냅니다. (Beta)
+                  </p>
+                </div>
+              </article>
+            </div>
+            <ol class="process">
+              <li data-i18n="integration.14">도입 상담</li>
+              <li data-i18n="integration.15">상품·컬러 데이터 연동</li>
+              <li data-i18n="integration.16">유료 PoC</li>
+              <li data-i18n="integration.17">정식 계약</li>
+            </ol>
+            <p data-i18n="integration.18" class="pricing">
+              진단은 이용량 기반으로,<br class="m" />
+              프로모션 이미지는 생성 건별로 과금합니다.
+            </p>
+
+            <div class="team">
+              <div>
+                <p data-i18n="integration.19" class="label">팀</p>
+                <h3 data-i18n="integration.20" class="h-title">섬유, AR, 현지 시장을 아는 팀</h3>
+              </div>
+              <ul>
+                <li data-i18n="integration.21"><b>CEO</b><span>섬유 생산 8년, 인도네시아 히잡 브랜드 운영</span></li>
+                <li data-i18n="integration.22"><b>CTO</b><span>싱가포르 AR 뷰티 서비스 리드 개발 3년</span></li>
+                <li data-i18n="integration.23">
+                  <b>CMO</b><span>인도네시아 TikTok 라이브커머스 데이터 분석 5년</span>
+                </li>
+                <li data-i18n="integration.24"><b>PM</b><span>데이터 기반 프로모션 알고리즘 분석</span></li>
+              </ul>
+              <p data-i18n="integration.25" class="creds">
+                고려대학교 캠퍼스타운 입주 ·<br class="m" />
+                청년창업사관학교 16기 · 특허 출원
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="band band-ink cta" id="inquiry">
+          <div class="wrap cta-in">
+            <div class="cta-copy">
+              <p data-i18n="contact.1" class="label">도입 문의</p>
+              <h2 data-i18n="contact.2">우리 브랜드 고객으로<br /><em>먼저 확인해 보세요</em></h2>
+              <p data-i18n="contact.3" class="lead">
+                상품 이미지와 컬러 정보를 보내주시면,<br class="m" />
+                유료 PoC 범위를 함께 정해 드립니다.
+              </p>
+            </div>
+            <form class="contact js-inquiry" id="contact-form" data-source="contact" novalidate>
+              <span class="contact-title">CONTACT</span>
+              <label class="fld"
+                ><span>Name / Company</span
+                ><input name="name" type="text" autocomplete="organization" placeholder="이름 / 회사명" required
+              /></label>
+              <label class="fld"
+                ><span>Phone #</span
+                ><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+82 10-0000-0000"
+              /></label>
+              <label class="fld"
+                ><span>Email</span
+                ><input name="email" type="email" autocomplete="email" placeholder="name@company.com" required
+              /></label>
+              <button data-i18n="contact.4" type="submit" class="btn btn-grad">문의 보내기</button>
+              <p class="form-msg" role="status"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <div class="foot-l">
+          <img src="assets/img/logo-mo.png" width="1260" height="232" alt="Modestry On" /><span class="foot-slogan"
+            >FIND YOUR BEST HIJAB</span
+          ><span data-i18n="footer.1">Modestry On · 주식회사 컬러루트</span>
+        </div>
+        <span>© 2026 Coloroute Inc.</span>
+      </div>
+    </footer>
+  </body>
+</html>
